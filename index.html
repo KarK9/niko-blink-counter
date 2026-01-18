@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Niko Blink Counter</title>
+
+    <link rel="stylesheet" href="./src/css/base.css" />
+    <link rel="stylesheet" href="./src/css/layout.css" />
+    <link rel="stylesheet" href="./src/css/counter.css" />
+  </head>
+
+  <body>
+    <main class="app" aria-label="Niko Blink Counter">
+      <section class="card">
+        <h1 class="title">Niko Blink Counter</h1>
+
+        <div class="gif-wrap" aria-hidden="true">
+          <img
+            id="nikoGif"
+            src="./assets/niko-oneshot.gif"
+            alt="Niko blinking (OneShot)"
+          />
+        </div>
+
+        <div class="scoreboard">
+          <div class="score">
+            <div class="score-label">Niko blinks</div>
+            <div id="nikoCount" class="score-value">0</div>
+          </div>
+
+          <div class="score">
+            <div class="score-label">Your blinks</div>
+            <div id="userCount" class="score-value">0</div>
+          </div>
+        </div>
+
+        <div class="streak">
+          <div class="streak-row">
+            <div class="streak-block">
+              <div class="streak-label">No-blink streak</div>
+              <div id="streakTime" class="streak-value">00:00</div>
+            </div>
+
+            <div class="streak-block">
+              <div class="streak-label">Best streak</div>
+              <div id="bestStreakTime" class="streak-value">00:00</div>
+            </div>
+          </div>
+
+          <div class="streak-hint">(press “I blinked” to ruin it)</div>
+        </div>
+
+        <p id="rivalry" class="rivalry" aria-live="polite"></p>
+
+        <div class="controls">
+          <button id="userBlinkBtn" class="btn btn-primary" type="button">
+            I blinked 😭
+          </button>
+
+          <button id="resetBtn" class="btn" type="button">Reset</button>
+
+          <button
+            id="pauseBtn"
+            class="btn"
+            type="button"
+            aria-pressed="false"
+          >
+            Pause
+          </button>
+        </div>
+
+        <p id="status" class="status" aria-live="polite"></p>
+      </section>
+    </main>
+
+    <script type="module" src="./src/js/main.js"></script>
+  </body>
+</html>
